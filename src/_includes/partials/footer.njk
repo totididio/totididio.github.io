@@ -12,6 +12,9 @@
     {%- if "/privacy/" | hasPage(collections.all) %}
     <li><a href="/privacy/">Privacy</a></li>
     {%- endif %}
+    {%- if "/colophon/" | hasPage(collections.all) %}
+    <li><a href="/colophon/#access">Accessibility</a></li>
+    {%- endif %}
     <li><a href="https://www.linkedin.com/in/totididio">LinkedIn</a></li>
     <li>Last updated {{ site.updated | readableDate }}</li>
   </ul>
