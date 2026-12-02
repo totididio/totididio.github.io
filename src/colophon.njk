@@ -3,7 +3,7 @@ layout: layouts/base.njk
 title: "How this site is built · Salvatore Di Dio"
 description: "A personal site with a carbon budget: what it weighs, how that is measured, and what was left out."
 permalink: /colophon/
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 <article class="page">
   <header class="page-head">
@@ -26,7 +26,7 @@ updated: 2026-11-11
           <tbody>
             <tr><td>Total weight on first visit</td><td class="num">82 KB</td><td class="num">150 KB</td></tr>
             <tr><td>Emissions per visit</td><td class="num">0.010 g CO<sub>2</sub>e</td><td class="num">0.03 g</td></tr>
-            <tr><td>Stylesheet, compressed</td><td class="num">5.0 KB</td><td class="num">8 KB</td></tr>
+            <tr><td>Stylesheet, compressed</td><td class="num">6.1 KB</td><td class="num">8 KB</td></tr>
             <tr><td>JavaScript, compressed</td><td class="num">0.8 KB</td><td class="num">1.5 KB</td></tr>
             <tr><td>Requests to other companies while loading</td><td class="num">0</td><td class="num">0</td></tr>
           </tbody>
@@ -98,11 +98,33 @@ updated: 2026-11-11
       <h2 id="access">Accessibility</h2>
     </div>
     <div class="body">
-      <p>The target is WCAG 2.2 at level AA: text contrast above the AAA threshold in both themes,
-         full keyboard navigation, targets at least 44 pixels high, motion reduced when your
-         system asks for it. Automated checks with axe-core found no violations on 5 November
-         2026. Automated checks do not catch everything: if something does not work for you,
-         please <a href="mailto:{{ site.email }}">tell me</a>.</p>
+      <p>The target is WCAG 2.2 at level AA. The site is built to meet it, but it has not had a
+         formal audit by a third party, so it makes no claim of full conformance.</p>
+      <h3 class="sub">What the site does</h3>
+      <ul>
+        <li>Text contrast above the AAA threshold in both the light and the dark theme.</li>
+        <li>Every page can be used with the keyboard alone, with a visible focus ring.</li>
+        <li>Buttons and navigation links are at least 44 pixels high.</li>
+        <li>Motion is reduced when your system asks for it, and nothing moves on its own.</li>
+        <li>Pages reflow at 400% zoom and with wider text spacing, without sideways scrolling.</li>
+        <li>In Windows high-contrast mode, the timeline and focus ring use your system colours.</li>
+        <li>Abbreviations are written out the first time they appear on a page.</li>
+      </ul>
+      <h3 class="sub">How it was checked</h3>
+      <p>Automated checks with axe-core found no violations on 5 November 2026. On 1 December 2026
+         every page was checked again at phone and desktop widths: headings, text alternatives,
+         link names, contrast, zoom and text spacing. Automated checks do not catch everything.</p>
+      <h3 class="sub">Known limits</h3>
+      <ul>
+        <li>Links to other sites open in a new tab; screen readers announce it.</li>
+        <li>Pages on other sites, such as publishers, the ADI Design Index and YouTube, are outside
+            my control.</li>
+        <li>Captions for the talks depend on YouTube, and some talks are in Italian only.</li>
+        <li>The <cite>Interferenze</cite> podcast will be published with a transcript of each episode.</li>
+      </ul>
+      <h3 class="sub">Tell me</h3>
+      <p>If something does not work for you, <a href="mailto:{{ site.email }}">write to me</a> with the
+         page and what happened. I will fix it, or send you the content in another form.</p>
     </div>
   </section>
 

@@ -330,7 +330,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .data.text td:not(:first-child) { white-space: normal; }
 .data.text td.num { white-space: nowrap; }
 .data .line { display: block; }
-.data .recog { font-size: 0.92em; }
+.data .recog { font-size: max(0.92em, 0.875rem); }
 .questions { max-width: var(--measure); padding-left: 1.4em; font-size: var(--fs-m); line-height: 1.45; }
 .page .refs { list-style: none; padding-left: 0; margin: 0; }
 .refs li + li { margin-top: var(--s4); }
@@ -541,6 +541,17 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .tl-full ul > li + li { margin-top: var(--s2); }
 .tl-full ul > li::before { left: calc(-1 * var(--s6) - var(--dot) / 2 - 0.5px); top: 0.45em; }
 .tl-full > li:target .yr { color: var(--accent); }
+
+/* Windows high contrast: the system repaints backgrounds, so the line and the filled dots
+   would vanish. Draw them in the system text colour; hollow shapes stay hollow. */
+@media (forced-colors: active) {
+  .tl::before, .tl li::before, .tl-full ul > li::before, .tl-key li::before {
+    forced-color-adjust: none; background: CanvasText; border-color: CanvasText;
+  }
+  .t-organisation::before, .t-award::before { background: Canvas !important; }
+  .tl-full ul { border-left-color: CanvasText; }
+  :focus-visible { outline-color: Highlight; }
+}
 
 /* ---------- development placeholders ---------- */
 
