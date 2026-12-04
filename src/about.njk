@@ -69,7 +69,7 @@ credit: "Portrait © PUSH, Mauro Filippi."
         <li id="y{{ year }}"><h3 class="yr">{{ year }}</h3>
           <ul>
             {%- for t in items %}
-            <li class="t-{{ t.type }}"><span class="visually-hidden">{{ timeline.types[t.type] }}: </span>{{ t.text }}</li>
+            <li class="t-{{ t.type }}"><span class="visually-hidden">{{ timeline.types[t.type] }}: </span>{% if t.url %}<a href="{{ t.url }}">{{ t.text }}</a>{% else %}{{ t.text }}{% endif %}</li>
             {%- endfor %}
           </ul>
         </li>

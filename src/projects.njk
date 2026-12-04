@@ -125,7 +125,7 @@ permalink: /projects/
           <thead><tr><th scope="col">Role</th><th scope="col">Project</th><th scope="col">Funder</th><th scope="col">Period</th></tr></thead>
           <tbody>
           {%- for g in grants.current %}
-            <tr><td>{{ g.role }}</td>{{ projectCell(g) }}<td>{{ g.funder }}</td><td>{{ g.period }}</td></tr>
+            <tr{% if g.id %} id="g-{{ g.id }}"{% endif %}><td>{{ g.role }}</td>{{ projectCell(g) }}<td>{{ g.funder }}</td><td>{{ g.period }}</td></tr>
           {%- endfor %}
           </tbody>
         </table>
@@ -137,7 +137,7 @@ permalink: /projects/
           <thead><tr><th scope="col">Role</th><th scope="col">Project</th><th scope="col">Funder</th><th scope="col">Budget</th><th scope="col">Period</th></tr></thead>
           <tbody>
           {%- for g in grants.completed %}
-            <tr><td>{% if g.lead %}<strong>{{ g.role }}</strong>{% else %}{{ g.role }}{% endif %}</td>{{ projectCell(g) }}<td>{{ g.funder }}</td><td>{{ g.budget or "n/a" }}</td><td>{{ g.period }}</td></tr>
+            <tr{% if g.id %} id="g-{{ g.id }}"{% endif %}><td>{% if g.lead %}<strong>{{ g.role }}</strong>{% else %}{{ g.role }}{% endif %}</td>{{ projectCell(g) }}<td>{{ g.funder }}</td><td>{{ g.budget or "n/a" }}</td><td>{{ g.period }}</td></tr>
           {%- endfor %}
           </tbody>
         </table>

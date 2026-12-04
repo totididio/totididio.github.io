@@ -34,7 +34,7 @@ description: "How design can produce more sustainable behaviour in cities: open 
     <div class="body">
       <p>{{ a.text }}</p>
       <ul class="refs">
-      {%- for r in a.refs %}
+      {%- for r in a.refs | sort(true, false, "year") %}
         <li>
           {% if r.doi %}<a href="https://doi.org/{{ r.doi }}"{% if r.lang %} lang="{{ r.lang }}"{% endif %}>{{ r.title }}</a>{% else %}<cite{% if r.lang %} lang="{{ r.lang }}"{% endif %}>{{ r.title }}</cite>{% endif %}
           <span class="venue">{{ r.venue }}, {{ r.year }}</span>
