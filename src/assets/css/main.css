@@ -489,7 +489,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 /* ---------- 11. timeline: a strip on the home, the full list on About ---------- */
 
 /* One dot per milestone; the type is in the shape, not the colour:
-   project ●, organisation ○, academic ■, award ◆. */
+   project ●, organisation ○, academic ■, award ◆, personal ♥. */
 .tl li::before, .tl-full ul > li::before, .tl-key li::before {
   content: ""; position: absolute; box-sizing: border-box;
   width: var(--dot); height: var(--dot); border: 2px solid var(--sky); background: var(--sky);
@@ -497,6 +497,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .t-project::before { border-radius: 50%; }
 .t-organisation::before { border-radius: 50%; background: var(--paper) !important; }
 .t-award::before { transform: rotate(45deg) scale(0.85); background: var(--paper) !important; }
+:is(.tl, .tl-full, .tl-key) li.t-personal::before { content: "\2665"; content: "\2665" / ""; border: 0; background: var(--paper) !important; color: var(--sky); font-size: 1.05rem; line-height: var(--dot); text-align: center; }
 
 .tl, .tl-full, .tl-key { --dot: 0.75rem; list-style: none; margin: 0; padding: 0; }
 .tl-key { display: grid; gap: var(--s1); font-family: var(--font-sans); font-size: var(--fs-s); color: var(--ink-soft); }
@@ -559,6 +560,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
     forced-color-adjust: none; background: CanvasText; border-color: CanvasText;
   }
   .t-organisation::before, .t-award::before { background: Canvas !important; }
+  :is(.tl, .tl-full, .tl-key) li.t-personal::before { background: Canvas !important; color: CanvasText; }
   .tl-full > li::after { border-left-color: CanvasText; }
   :focus-visible { outline-color: Highlight; }
 }
