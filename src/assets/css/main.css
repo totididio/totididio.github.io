@@ -331,6 +331,8 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .data.text td.num { white-space: nowrap; }
 .data .line { display: block; }
 .data .recog { font-size: max(0.92em, 0.875rem); }
+.data tr[id] { scroll-margin-top: var(--s8); }
+.data tr:target > * { background: var(--mark); }
 .questions { max-width: var(--measure); padding-left: 1.4em; font-size: var(--fs-m); line-height: 1.45; }
 .page .refs { list-style: none; padding-left: 0; margin: 0; }
 .refs li + li { margin-top: var(--s4); }
@@ -533,11 +535,19 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 @keyframes tl-in { from { opacity: 0; translate: 0 0.5rem; } }
 
 /* About: years on the left, milestones on a vertical line. */
-.tl-full > li { display: grid; gap: var(--s2) var(--s6); padding-block: var(--s3); scroll-margin-top: var(--s8); }
-@media (min-width: 36rem) { .tl-full > li { grid-template-columns: 4rem minmax(0, 1fr); } }
+.tl-full > li { position: relative; display: grid; gap: var(--s2) var(--s6); padding-block: var(--s3); scroll-margin-top: var(--s8); }
+/* One unbroken line through every year: drawn on each year group, padding included. */
+.tl-full > li::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(var(--dot) / 2 - 0.5px); border-left: 1px solid var(--sky); }
+.tl-full > li:first-child::after { top: calc(var(--s3) + 0.45em); }
+.tl-full .yr { padding-left: calc(var(--dot) / 2 + var(--s6)); }
+@media (min-width: 36rem) {
+  .tl-full > li { grid-template-columns: 4rem minmax(0, 1fr); }
+  .tl-full > li::after { left: calc(4rem + var(--s6) + var(--dot) / 2 - 0.5px); }
+  .tl-full .yr { padding-left: 0; }
+}
 .tl-full .yr { font-family: var(--font-sans); font-size: var(--fs-base); font-weight: 600; font-variant-numeric: tabular-nums; }
-.tl-full ul { list-style: none; margin: 0 0 0 calc(var(--dot) / 2); padding: 0 0 0 var(--s6); border-left: 1px solid var(--sky); max-width: var(--measure); }
-.tl-full ul > li { position: relative; }
+.tl-full ul { list-style: none; margin: 0 0 0 calc(var(--dot) / 2); padding: 0 0 0 var(--s6); max-width: var(--measure); }
+.tl-full ul > li { position: relative; z-index: 1; }
 .tl-full ul > li + li { margin-top: var(--s2); }
 .tl-full ul > li::before { left: calc(-1 * var(--s6) - var(--dot) / 2 - 0.5px); top: 0.45em; }
 .tl-full > li:target .yr { color: var(--accent); }
@@ -549,7 +559,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
     forced-color-adjust: none; background: CanvasText; border-color: CanvasText;
   }
   .t-organisation::before, .t-award::before { background: Canvas !important; }
-  .tl-full ul { border-left-color: CanvasText; }
+  .tl-full > li::after { border-left-color: CanvasText; }
   :focus-visible { outline-color: Highlight; }
 }
 

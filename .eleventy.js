@@ -4,6 +4,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css" });
   eleventyConfig.addPassthroughCopy({ "src/root": "/" });
 
+  // Items whose key equals a value, e.g. timeline.items | where("type", "award")
+  eleventyConfig.addFilter("where", (arr, key, value) => (arr || []).filter((x) => x[key] === value));
+
   // Human-readable date, e.g. "25 August 2026"
   eleventyConfig.addFilter("readableDate", (value) => {
     const d = value instanceof Date ? value : new Date(value);

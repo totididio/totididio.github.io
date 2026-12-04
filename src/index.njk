@@ -46,6 +46,11 @@ credit: "Portrait © PUSH, Mauro Filippi."
 <section class="sec" aria-labelledby="h-timeline">
   <div class="label">
     <h2 id="h-timeline">Timeline</h2>
+    <ul class="tl-key" aria-label="Key">
+      {%- for key, name in timeline.types %}{% if timeline.items | selectattr("home") | where("type", key) | length %}
+      <li class="t-{{ key }}">{{ name }}</li>
+      {%- endif %}{% endfor %}
+    </ul>
     <ul class="links">
       <li><a href="/about/#timeline">Full timeline</a></li>
     </ul>
