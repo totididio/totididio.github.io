@@ -19,7 +19,7 @@
   ],
   "appearances": [
     {
-      "title": "Salvatore di Dio: Smart City, MIT, Sostenibilità Urbana, Push",
+      "title": "Salvatore Di Dio: Smart City, MIT, Sostenibilità Urbana, Push",
       "lang": "it",
       "kind": "podcast guest",
       "url": "https://open.spotify.com/episode/4Vf7EZmRlTIgwtPS4j5fXk",
@@ -30,7 +30,7 @@
       "title": "Course design with AI",
       "kind": "podcast guest",
       "url": "https://open.spotify.com/episode/12QsF2IeQerB05mHyUguUt",
-      "where": "FORTHEM Digital Competence podcast",
+      "where": "FORTHEM Digital Competence podcast (in English)",
       "year": 2025,
       "lang": "en"
     }
@@ -40,7 +40,8 @@
       "year": "2026",
       "title": "GenAI for Sustainable Mobility Behaviour Change: MUV's AI-Driven Game Engine",
       "event": "Innovate4Cities 2026 (UN-Habitat and the Global Covenant of Mayors), Nairobi",
-      "url": "https://www.innovate4cities.org/conference-schedule/genai-for-sustainable-mobility-behaviour-change-muvs-ai-driven-game-engine/"
+      "url": "https://www.innovate4cities.org/conference-schedule/genai-for-sustainable-mobility-behaviour-change-muvs-ai-driven-game-engine/",
+      "hideOnHome": true
     },
     {
       "year": "2026",

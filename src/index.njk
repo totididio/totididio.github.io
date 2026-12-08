@@ -179,7 +179,8 @@ credit: "Portrait © PUSH, Mauro Filippi."
           <span class="where facade-note">The player loads from YouTube only when you click: from then on Google receives your IP address.{% if "/privacy/" | hasPage(collections.all) %} <a href="/privacy/#video">More on the privacy page</a>.{% endif %}</span>
         </span>
       </li>
-      {%- set i = talks.invited | first %}
+      {#- The newest invited talk, skipping any marked hideOnHome. -#}
+      {%- set i = talks.invited | rejectattr("hideOnHome") | first %}
       <li>
         <span class="date">{{ i.year }}</span>
         <span class="what"><a href="{{ i.url }}">{{ i.title }}</a>
