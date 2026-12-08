@@ -2,6 +2,10 @@
   "updated": "2026-12-08",
   "news": [
     {
+      "when": "Oct 2026",
+      "text": "ADI Design Index 2026, three projects selected: <a href=\"https://www.adi-design.org/2026_r00658\">Instant Handbook</a>, <a href=\"https://www.adi-design.org/2026_o00681\">OSMOSI</a>, and the <a href=\"https://www.adi-design.org/2026_o00531\">Museum of the Diffuse Cities of the World</a>"
+    },
+    {
       "when": "Jun 2026",
       "text": "At <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7475593558792654849/\">Innovate4Cities in Nairobi</a>, the conference of UN-Habitat and the Global Covenant of Mayors, I presented MUV and the GenAI game engine we are building to personalise climate challenges for each citizen"
     },
