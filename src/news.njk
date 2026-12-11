@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+title: "News · Salvatore Di Dio"
+description: "Public talks, conferences, panels and seminars this year, with an archive of past years."
+permalink: /news/
+---
+<article class="page">
+  <header class="page-head">
+    <h1>News</h1>
+    <p class="lede">Where I have spoken in {{ newsYears.current }}: conferences, panels, seminars and public talks,
+       newest first. To invite me, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </header>
+
+  <section class="sec" aria-labelledby="y-current">
+    <div class="label">
+      <h2 id="y-current">{{ newsYears.current }}</h2>
+      {%- if newsYears.archive.length %}
+      <ul class="links" aria-label="Archive">
+        {%- for a in newsYears.archive %}
+        <li><a href="/news/{{ a.year }}/">{{ a.year }} archive</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+    <div class="body">
+      {%- if newsYears.items.length %}
+      {%- set items = newsYears.items %}
+      {% include "partials/news-list.njk" %}
+      {%- else %}
+      <p>Nothing yet this year.{% if newsYears.archive.length %} The <a href="/news/{{ newsYears.archive[0].year }}/">{{ newsYears.archive[0].year }} archive</a> lists last year's talks.{% endif %}</p>
+      {%- endif %}
+    </div>
+  </section>
+</article>

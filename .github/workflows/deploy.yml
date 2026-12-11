@@ -6,6 +6,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # 1 January, 00:10 in Rome (23:10 UTC on 31 December): the News page moves to the
+  # new year and last year's talks get their /news/YYYY/ archive page.
+  schedule:
+    - cron: "10 23 31 12 *"
+    - cron: "0 6 1 1 *"   # a second run in case GitHub delays or drops the first
 
 permissions:
   contents: read

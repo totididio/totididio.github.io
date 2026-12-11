@@ -1,0 +1,27 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: newsYears.archive
+  size: 1
+  alias: y
+permalink: "/news/{{ y.year }}/"
+eleventyComputed:
+  title: "News {{ y.year }} · Salvatore Di Dio"
+  description: "Public talks, conferences, panels and seminars in {{ y.year }}."
+---
+<article class="page">
+  <header class="page-head">
+    <h1>News {{ y.year }}</h1>
+    <p class="lede">Where I spoke in {{ y.year }}, newest first. This year's talks are on the <a href="/news/">News</a> page.</p>
+  </header>
+
+  <section class="sec" aria-labelledby="y-{{ y.year }}">
+    <div class="label">
+      <h2 id="y-{{ y.year }}">{{ y.year }}</h2>
+    </div>
+    <div class="body">
+      {%- set items = y.items %}
+      {% include "partials/news-list.njk" %}
+    </div>
+  </section>
+</article>

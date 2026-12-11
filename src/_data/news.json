@@ -1,0 +1,62 @@
+{
+  "about": "Public talks, conferences, panels and seminars, from the CV vault (letters A and T) from January 2026. The News page shows the current year; earlier years move to /news/YYYY/ on their own, at the first build of the new year. 'date' is YYYY-MM-DD, or YYYY-MM when the day is not certain.",
+  "items": [
+    {
+      "date": "2026-11-17",
+      "role": "Sponsorship Chair, organising committee",
+      "event": "GALA 2026, the 15th Games and Learning Alliance Conference, Serious Games Society and University of L'Aquila",
+      "place": "L'Aquila",
+      "url": "https://conf.seriousgamessociety.org/gala-2026-organization/"
+    },
+    {
+      "date": "2026-10-28",
+      "role": "Speaker",
+      "title": "Storie di successo: la Sicilia che innova. Persone, AI e idee che stanno cambiando il futuro",
+      "lang": "it",
+      "event": "Mondadori Academy Forum and Orienta, Cantieri Culturali alla Zisa",
+      "place": "Palermo",
+      "url": "https://www.mondadoriacademyforum.it/tappe/palermo"
+    },
+    {
+      "date": "2026-10-27",
+      "role": "Speaker",
+      "title": "Dal centro ai margini, per unire. Generazioni più libere in città digitali e inclusive",
+      "lang": "it",
+      "event": "Generazioni Digitali, by Develhope, in the ZEN district",
+      "place": "Palermo",
+      "url": "https://generazionidigitali.develhope.co/it/zen"
+    },
+    {
+      "date": "2026-10-23",
+      "role": "Panel host",
+      "title": "Territori protagonisti del cambiamento: attori, proprietà e impatto",
+      "lang": "it",
+      "event": "Immaginari futuri, the 25th anniversary of CESIE, Cantieri Culturali alla Zisa",
+      "place": "Palermo",
+      "url": "https://cesie.org/immaginarifuturi/"
+    },
+    {
+      "date": "2026-10-07",
+      "role": "Paper",
+      "title": "Designing Climate Information Services: A Case for Service Remanufacturing from Northern Ghana",
+      "event": "EuAReman 2026, the 1st Europe–Africa Workshop on Remanufacturing, National Research Council (CNR)",
+      "place": "Palermo",
+      "url": "https://www.euareman.org"
+    },
+    {
+      "date": "2026-06-24",
+      "role": "Paper",
+      "title": "GenAI for Sustainable Mobility Behaviour Change: MUV's AI-Driven Game Engine",
+      "event": "Innovate4Cities 2026, UN-Habitat and the Global Covenant of Mayors for Climate and Energy",
+      "place": "Nairobi",
+      "url": "https://www.innovate4cities.org/conference-schedule/genai-for-sustainable-mobility-behaviour-change-muvs-ai-driven-game-engine/"
+    },
+    {
+      "date": "2026-03",
+      "role": "Speaker, round table",
+      "title": "University teaching and artificial intelligence",
+      "event": "Didacta 2026, round table of the Italian Ministry of University and Research (MUR) and the CRUI Foundation of Italian university rectors",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7438529045304209408/"
+    }
+  ]
+}

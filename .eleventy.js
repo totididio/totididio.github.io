@@ -15,6 +15,13 @@ export default function (eleventyConfig) {
     });
   });
 
+  // Day and month for a news row: "2026-10-28" -> "28 Oct", "2026-03" -> "Mar".
+  eleventyConfig.addFilter("newsDate", (value) => {
+    const [y, m, d] = String(value).split("-").map(Number);
+    const month = new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString("en-GB", { month: "short", timeZone: "UTC" });
+    return d ? `${d} ${month}` : month;
+  });
+
   // A link is printed only when its page exists, so the site can be published
   // one page at a time without ever shipping a 404.
   // External links open in a new tab, and say so to screen readers. Video facades are

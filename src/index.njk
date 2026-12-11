@@ -131,19 +131,21 @@ credit: "Portrait © PUSH, Mauro Filippi."
 </section>
 </div>
 
-{#- 5. Recent activity on a tinted band: dated news, then talks in one list. -#}
+{#- 5. Recent activity on a tinted band: featured news, then talks in one list. -#}
 <div class="band">
 <div class="wrap">
 <section class="sec" aria-labelledby="h-news">
   <div class="label">
-    <h2 id="h-news">News</h2>
+    <h2 id="h-news">Featured</h2>
     <p class="meta">Updated {{ now.updated | readableDate }}</p>
-    {%- if "/about/" | hasPage(collections.all) %}
     <ul class="links">
+      {%- if "/news/" | hasPage(collections.all) %}
+      <li><a href="/news/">News {{ newsYears.current }}</a></li>
+      {%- endif %}
+      {%- if "/about/" | hasPage(collections.all) %}
       <li><a href="/about/#awards">Awards</a></li>
-      <li><a href="/about/#positions">Positions</a></li>
+      {%- endif %}
     </ul>
-    {%- endif %}
   </div>
   <div class="body">
     <ul class="rows">
