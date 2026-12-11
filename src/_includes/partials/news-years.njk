@@ -1,0 +1,10 @@
+{#- Links to every year of news except the one on screen. Expects `here` (a year). -#}
+<p class="meta" id="news-archive">Archive</p>
+<ul class="links" aria-labelledby="news-archive">
+  {%- if here != newsYears.current %}
+  <li><a href="/news/"><span class="visually-hidden">News </span>{{ newsYears.current }}</a></li>
+  {%- endif %}
+  {%- for a in newsYears.archive %}{% if a.year != here %}
+  <li><a href="/news/{{ a.year }}/"><span class="visually-hidden">News </span>{{ a.year }}</a></li>
+  {%- endif %}{% endfor %}
+</ul>

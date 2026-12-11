@@ -1,14 +1,15 @@
 ---
 layout: layouts/base.njk
-title: "Talks and interviews · Salvatore Di Dio"
-description: "TEDx talks, invited talks at international conferences, and interviews."
+title: "Watch and listen · Salvatore Di Dio"
+description: "TEDx talks to watch, and interviews and podcasts to listen to."
 permalink: /talks/
 ---
 <article class="page">
   <header class="page-head">
-    <h1>Talks and interviews</h1>
-    <p class="lede">To invite me to speak, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
-       I speak in English and Italian.</p>
+    <h1>Watch and listen</h1>
+    <p class="lede">Talks to watch and interviews to listen to, in English and Italian. Conferences and
+       public talks, year by year, are on the <a href="/news/">News</a> page. To invite me to speak, write to
+       <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
   </header>
 
   <section class="sec" aria-labelledby="tedx">
@@ -28,23 +29,6 @@ permalink: /talks/
       </ul>
       <p class="facade-note">The player loads from YouTube only when you
          click: from then on Google receives your IP address. <a href="/privacy/#video">More on the privacy page</a>.</p>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="invited">
-    <div class="label">
-      <h2 id="invited">Selected international talks and events</h2>
-    </div>
-    <div class="body">
-      <ul class="rows">
-        {%- for t in talks.invited %}
-        <li>
-          <span class="date">{{ t.year }}</span>
-          <span class="what">{% if t.url %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}
-            <span class="where">{{ t.event }}{% if t.programme %} &middot; <a href="{{ t.programme }}">{{ t.programmeLabel or "programme" }}<span class="visually-hidden"> of {{ t.title }}</span></a>{% endif %}</span></span>
-        </li>
-        {%- endfor %}
-      </ul>
     </div>
   </section>
 

@@ -18,6 +18,8 @@ eleventyComputed:
   <section class="sec" aria-labelledby="y-{{ y.year }}">
     <div class="label">
       <h2 id="y-{{ y.year }}">{{ y.year }}</h2>
+      {%- set here = y.year %}
+      {% include "partials/news-years.njk" %}
     </div>
     <div class="body">
       {%- set items = y.items %}

@@ -15,9 +15,10 @@ export default function (eleventyConfig) {
     });
   });
 
-  // Day and month for a news row: "2026-10-28" -> "28 Oct", "2026-03" -> "Mar".
+  // Day and month for a news row: "2026-10-28" -> "28 Oct", "2026-03" -> "Mar", "2025" -> "2025".
   eleventyConfig.addFilter("newsDate", (value) => {
     const [y, m, d] = String(value).split("-").map(Number);
+    if (!m) return String(y);
     const month = new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString("en-GB", { month: "short", timeZone: "UTC" });
     return d ? `${d} ${month}` : month;
   });

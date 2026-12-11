@@ -161,11 +161,11 @@ credit: "Portrait © PUSH, Mauro Filippi."
 
 <section class="sec" aria-labelledby="h-talks">
   <div class="label">
-    <h2 id="h-talks">Talks and interviews</h2>
+    <h2 id="h-talks">Watch and listen</h2>
     <p class="meta">In English and Italian</p>
-    {%- if "/talks/" | hasPage(collections.all) %}
+    {%- if "/news/" | hasPage(collections.all) %}
     <ul class="links">
-      <li><a href="/talks/">All talks and interviews</a></li>
+      <li><a href="/news/">Conferences and public talks</a></li>
     </ul>
     {%- endif %}
   </div>
@@ -181,7 +181,6 @@ credit: "Portrait © PUSH, Mauro Filippi."
           <span class="where facade-note">The player loads from YouTube only when you click: from then on Google receives your IP address.{% if "/privacy/" | hasPage(collections.all) %} <a href="/privacy/#video">More on the privacy page</a>.{% endif %}</span>
         </span>
       </li>
-      {#- Conference talks stay on the Talks page; the home shows the TEDx talks and the interviews. -#}
       {%- for t in (talks.appearances | sort(true, false, "year")).concat(talks.talks) %}
       <li>
         <span class="date">{{ t.year }}</span>

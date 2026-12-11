@@ -6,7 +6,8 @@
     <span class="what">
       {%- set label = n.title or n.role %}
       {%- if n.url %}<a href="{{ n.url }}"{% if n.title and n.lang %} lang="{{ n.lang }}"{% endif %}>{{ label }}</a>{% else %}<span{% if n.title and n.lang %} lang="{{ n.lang }}"{% endif %}>{{ label }}</span>{% endif %}
-      <span class="where">{% if n.title %}{{ n.role }}, {% endif %}{{ n.event }}{% if n.place %}, {{ n.place }}{% endif %}</span></span>
+      <span class="where">{% if n.title %}{{ n.role }}, {% endif %}{{ n.event }}{% if n.place %}, {{ n.place }}{% endif %}
+        {%- if n.programme %} &middot; <a href="{{ n.programme }}">{{ n.programmeLabel or "programme" }}<span class="visually-hidden"> of {{ label }}</span></a>{% endif %}</span></span>
   </li>
   {%- endfor %}
 </ul>

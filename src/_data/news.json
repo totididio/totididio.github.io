@@ -1,5 +1,5 @@
 {
-  "about": "Public talks, conferences, panels and seminars, from the CV vault (letters A and T) from January 2026. The News page shows the current year; earlier years move to /news/YYYY/ on their own, at the first build of the new year. 'date' is YYYY-MM-DD, or YYYY-MM when the day is not certain.",
+  "about": "Public talks, conferences, panels and seminars: from January 2026 taken from the CV vault (letters A and T); earlier years are the invited conference talks that used to be on the Talks page, dated from the vault. The News page shows the current year; earlier years have their own /news/YYYY/ page, and a new year moves over on its own at the first build of January. 'date' is YYYY-MM-DD, YYYY-MM or YYYY, as precise as the source.",
   "items": [
     {
       "date": "2026-12-10",
@@ -64,6 +64,135 @@
       "title": "University teaching and artificial intelligence",
       "event": "Didacta 2026, round table of the Italian Ministry of University and Research (MUR) and the CRUI Foundation of Italian university rectors",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7438529045304209408/"
+    },
+    {
+      "date": "2025-10",
+      "role": "Invited speaker",
+      "title": "Student-Centred by Design: Enhancing the AI Opportunity Landscape for Higher Education Teaching",
+      "event": "3rd Innovative Pedagogy Symposium, FORTHEM Alliance",
+      "place": "Mainz",
+      "programme": "/assets/img/evidence/2025-forthem-mainz.avif"
+    },
+    {
+      "date": "2025-09",
+      "role": "Invited by EIT Urban Mobility",
+      "title": "Politicians Exchange Forum",
+      "event": "CIVITAS 2025 Urban Mobility Days",
+      "place": "Vilnius",
+      "url": "https://civitas.eu/resources/politicians-exchange-forum-meeting-30-september-2025-draft-agenda"
+    },
+    {
+      "date": "2025-09",
+      "role": "Paper, with Domenico Schillaci",
+      "title": "GenAI for Sustainable Mobility Behavior Change: Building MUV's AI Driven Game Engine",
+      "event": "9th International Conference on Models and Technologies for Intelligent Transportation Systems (MT-ITS), University of Luxembourg",
+      "place": "Luxembourg",
+      "url": "https://doi.org/10.1109/MT-ITS68460.2025.11223550"
+    },
+    {
+      "date": "2025",
+      "role": "Paper, with Domenico Schillaci",
+      "title": "Engaging Gen Z in Transformational Games: How Complementary Features Enhance Core Mechanics",
+      "event": "GALA 2025, Games and Learning Alliance Conference, Utrecht University",
+      "place": "Utrecht",
+      "url": "https://conf.seriousgamessociety.org/program/"
+    },
+    {
+      "date": "2024-11",
+      "role": "Organiser and facilitator",
+      "title": "Enhancing Public Participation in Urban Design through Digital Tools and Community Engagement: the cases of Vivo mi Calle and OSMOSI",
+      "event": "World Urban Forum 12, UN-Habitat",
+      "place": "Cairo",
+      "url": "https://wuf.unhabitat.org/event/wuf12/enhancing-public-participation-urban-design-through-digital-tools-and-community"
+    },
+    {
+      "date": "2023-06",
+      "role": "Organiser",
+      "title": "CSX Urban Thinkers Campus 2023: Communities' Sustainable eXperiences",
+      "event": "Urban Thinkers Campus with UN-Habitat, Farm Cultural Park and the Madonie Living Lab",
+      "place": "Favara, Mazzarino and Petralia Sottana",
+      "url": "https://unhabitat.org/urbanthinkers"
+    },
+    {
+      "date": "2021-09",
+      "role": "Organiser",
+      "title": "Favara Urban Thinkers Campus 2021: Countless Futures",
+      "event": "Urban Thinkers Campus with UN-Habitat and Farm Cultural Park, at the second Countless Cities biennale",
+      "place": "Favara and the Sicani mountains",
+      "url": "https://unhabitat.org/urbanthinkers"
+    },
+    {
+      "date": "2019-11",
+      "role": "Invited speaker",
+      "title": "MUV: The citizen-driven sustainable mobility game-changer",
+      "event": "Smart City Expo World Congress, Barcelona City Council stand",
+      "place": "Barcelona",
+      "programme": "/assets/img/evidence/2019-scewc-barcelona.avif",
+      "programmeLabel": "session flyer"
+    },
+    {
+      "date": "2019-11",
+      "role": "Organiser",
+      "title": "Palermo Urban Thinkers Campus 2019: Human Flows",
+      "event": "Urban Thinkers Campus with UN-Habitat, on sustainable mobility, at the port, a railway station and the airport",
+      "place": "Palermo",
+      "url": "https://unhabitat.org/urbanthinkers"
+    },
+    {
+      "date": "2019-06",
+      "role": "Organiser",
+      "title": "Favara Urban Thinkers Campus 2019: Countless Cities",
+      "event": "Urban Thinkers Campus with UN-Habitat and Farm Cultural Park, at the first Countless Cities biennale",
+      "place": "Favara and Santo Stefano Quisquina",
+      "url": "https://unhabitat.org/urbanthinkers"
+    },
+    {
+      "date": "2018-02",
+      "role": "Training organiser, with PUSH",
+      "title": "Design Sprint for Urban Innovation",
+      "event": "World Urban Forum 9, UN-Habitat",
+      "place": "Kuala Lumpur",
+      "programme": "/assets/img/evidence/2018-wuf9-kuala-lumpur.avif"
+    },
+    {
+      "date": "2018-01",
+      "role": "Poster, with Giuffrè, Marradi and Schillaci",
+      "title": "Trends, projections and European case studies about how sharing economy solutions can foster more sustainable transportation",
+      "event": "Transportation Research Board 97th Annual Meeting",
+      "place": "Washington DC",
+      "url": "https://trid.trb.org/View/1494321"
+    },
+    {
+      "date": "2017-04",
+      "role": "Organiser",
+      "title": "Palermo Urban Thinkers Campus 2017: Right to the Future",
+      "event": "Urban Thinkers Campus with UN-Habitat, Palazzo Sant'Elia",
+      "place": "Palermo",
+      "url": "https://unhabitat.org/urbanthinkers"
+    },
+    {
+      "date": "2016-10",
+      "role": "Workshop organiser",
+      "title": "Service Design for Urban Innovation",
+      "event": "Habitat III, the United Nations Conference on Housing and Sustainable Urban Development, Habitat III Village",
+      "place": "Quito",
+      "url": "https://habitat3.org/the-conference/village/51-service-design-for-urban-innovation"
+    },
+    {
+      "date": "2015-09",
+      "role": "Organiser",
+      "title": "Palermo Urban Thinkers Campus 2015: City as a Service",
+      "event": "The first Urban Thinkers Campus in Sicily, with UN-Habitat, Cantieri Culturali alla Zisa",
+      "place": "Palermo",
+      "url": "https://unhabitat.org/urbanthinkers"
+    },
+    {
+      "date": "2014-12",
+      "role": "Invited speaker",
+      "title": "Mobility and Behaviours: trafficO2",
+      "event": "Behavior, Energy and Climate Change Conference (BECC)",
+      "place": "Washington DC",
+      "programme": "/assets/img/evidence/2014-becc-washington.avif"
     }
   ]
 }

@@ -15,11 +15,8 @@ permalink: /news/
     <div class="label">
       <h2 id="y-current">{{ newsYears.current }}</h2>
       {%- if newsYears.archive.length %}
-      <ul class="links" aria-label="Archive">
-        {%- for a in newsYears.archive %}
-        <li><a href="/news/{{ a.year }}/">{{ a.year }} archive</a></li>
-        {%- endfor %}
-      </ul>
+      {%- set here = newsYears.current %}
+      {% include "partials/news-years.njk" %}
       {%- endif %}
     </div>
     <div class="body">
