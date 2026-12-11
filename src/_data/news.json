@@ -2,6 +2,13 @@
   "about": "Public talks, conferences, panels and seminars, from the CV vault (letters A and T) from January 2026. The News page shows the current year; earlier years move to /news/YYYY/ on their own, at the first build of the new year. 'date' is YYYY-MM-DD, or YYYY-MM when the day is not certain.",
   "items": [
     {
+      "date": "2026-12-10",
+      "role": "Gondola Pitch for MUV, to investors",
+      "event": "SKInnovation Italy 2026, open innovation between start-ups, corporates and investors, with the National Centre for Sustainable Mobility (MOST)",
+      "place": "Madonna di Campiglio",
+      "url": "https://www.b2match.com/e/skinnovation-italy-2026"
+    },
+    {
       "date": "2026-11-17",
       "role": "Sponsorship Chair, organising committee",
       "event": "GALA 2026, the 15th Games and Learning Alliance Conference, Serious Games Society and University of L'Aquila",
@@ -52,7 +59,7 @@
       "url": "https://www.innovate4cities.org/conference-schedule/genai-for-sustainable-mobility-behaviour-change-muvs-ai-driven-game-engine/"
     },
     {
-      "date": "2026-03",
+      "date": "2026-03-13",
       "role": "Speaker, round table",
       "title": "University teaching and artificial intelligence",
       "event": "Didacta 2026, round table of the Italian Ministry of University and Research (MUR) and the CRUI Foundation of Italian university rectors",
