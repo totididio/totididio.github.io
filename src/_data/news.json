@@ -1,5 +1,5 @@
 {
-  "about": "Public talks, conferences, panels and seminars: from January 2026 taken from the CV vault (letters A and T); earlier years are the invited conference talks that used to be on the Talks page, dated from the vault. The News page shows the current year; earlier years have their own /news/YYYY/ page, and a new year moves over on its own at the first build of January. 'date' is YYYY-MM-DD, YYYY-MM or YYYY, as precise as the source.",
+  "about": "Public talks, conferences, panels and seminars: from January 2026 taken from the CV vault (letters A and T); earlier years are the conference entries of the vault (letter A), plus two guest lectures of 2025 found in the university missions portal. The News page shows the current year; earlier years have their own /news/YYYY/ page, and a new year moves over on its own at the first build of January. 'date' is YYYY-MM-DD, YYYY-MM or YYYY, as precise as the source.",
   "items": [
     {
       "date": "2026-12-10",
@@ -63,7 +63,30 @@
       "role": "Speaker, round table",
       "title": "University teaching and artificial intelligence",
       "event": "Didacta 2026, round table of the Italian Ministry of University and Research (MUR) and the CRUI Foundation of Italian university rectors",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7438529045304209408/"
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7438529045304209408/",
+      "place": "Florence"
+    },
+    {
+      "date": "2025-12",
+      "role": "Guest seminar, invited by Prof. Pierluigi Coppola",
+      "title": "Sustainable Mobility Behavior and Policies",
+      "event": "Course at Politecnico di Milano",
+      "place": "Milan"
+    },
+    {
+      "date": "2025-11",
+      "role": "Paper, with Domenico Schillaci",
+      "title": "Engaging Gen Z in Transformational Games: How Complementary Features Enhance Core Mechanics",
+      "event": "GALA 2025, Games and Learning Alliance Conference, Utrecht University",
+      "place": "Utrecht",
+      "url": "https://conf.seriousgamessociety.org/program/"
+    },
+    {
+      "date": "2025-11",
+      "role": "Guest lecture, then two days as tutor in the Impact Studio",
+      "title": "Reinventing business to contribute to the development agenda: a practical view",
+      "event": "Course at Sciences Po",
+      "place": "Paris"
     },
     {
       "date": "2025-10",
@@ -72,6 +95,13 @@
       "event": "3rd Innovative Pedagogy Symposium, FORTHEM Alliance",
       "place": "Mainz",
       "programme": "/assets/img/evidence/2025-forthem-mainz.avif"
+    },
+    {
+      "date": "2025-10",
+      "role": "Organiser",
+      "title": "Tour delle Comunità del Mondo",
+      "lang": "it",
+      "event": "Conference of the Museo delle Città del Mondo Diffuso project, CHANGES extended partnership (PNRR)"
     },
     {
       "date": "2025-09",
@@ -90,12 +120,75 @@
       "url": "https://doi.org/10.1109/MT-ITS68460.2025.11223550"
     },
     {
+      "date": "2025-09",
+      "role": "Organiser",
+      "title": "OSMOSI Dialogues: Participatory Practices in Hybrid Spaces",
+      "event": "International conference of the OSMOSI research project (PRIN 2022), led by Politecnico di Milano",
+      "place": "Milan"
+    },
+    {
+      "date": "2025-06",
+      "role": "Opening speaker",
+      "title": "Digital Design Destiny",
+      "event": "Digital Design Days",
+      "place": "Palermo"
+    },
+    {
+      "date": "2025-05",
+      "role": "Invited speaker",
+      "title": "Design Synergy: Service Learning, Peer Mentoring, and Generative AI for Adaptive Design Education",
+      "event": "FORTHEM Digital Academy: Empowering Teaching, FORTHEM Alliance"
+    },
+    {
+      "date": "2025-04",
+      "role": "Speaker",
+      "title": "Phygital Design",
+      "event": "Children as vulnerable users of IoT AI-based technologies, conference of the PRIN 2022 project CURA, University of Palermo",
+      "place": "Palermo"
+    },
+    {
+      "date": "2025-03",
+      "role": "Organiser",
+      "title": "World Information Architecture Day 2025",
+      "event": "With WIAD, PUSH, the University of Palermo and the Master in Interaction Design, Magnisi Studio",
+      "place": "Palermo"
+    },
+    {
+      "date": "2025-03",
+      "role": "Speaker, panel on AI in teaching",
+      "title": "AI e didattica innovativa: casi di utilizzo nei curricula di design",
+      "lang": "it",
+      "event": "Didacta 2025, programme of the Conference of Italian University Rectors (CRUI)",
+      "place": "Florence"
+    },
+    {
+      "date": "2025-02",
+      "role": "Speaker, two sessions",
+      "title": "PNRR x Italian Design",
+      "event": "Italian Society of Design (SID) conference on design in the National Recovery and Resilience Plan, Politecnico di Milano",
+      "place": "Milan"
+    },
+    {
+      "date": "2025-01",
+      "role": "Speaker",
+      "title": "Didattica innovativa nei laboratori di Design della Comunicazione",
+      "lang": "it",
+      "event": "Innovative Teaching Day, Teaching and Learning Centre of the University of Palermo, Palazzo Steri",
+      "place": "Palermo"
+    },
+    {
+      "date": "2025-01",
+      "role": "Invited speaker",
+      "title": "Università e carcere: studi ed esperienze",
+      "lang": "it",
+      "event": "Conference of the University of Palermo's prison campus, Palazzo Steri",
+      "place": "Palermo"
+    },
+    {
       "date": "2025",
-      "role": "Paper, with Domenico Schillaci",
-      "title": "Engaging Gen Z in Transformational Games: How Complementary Features Enhance Core Mechanics",
-      "event": "GALA 2025, Games and Learning Alliance Conference, Utrecht University",
-      "place": "Utrecht",
-      "url": "https://conf.seriousgamessociety.org/program/"
+      "role": "Paper",
+      "title": "Advancing design education: integrating service design, peer mentoring and generative AI in project-based learning",
+      "event": "EDULEARN25, International Conference on Education and New Learning Technologies, Architecture and Interior Design Education session"
     },
     {
       "date": "2024-11",
@@ -106,6 +199,58 @@
       "url": "https://wuf.unhabitat.org/event/wuf12/enhancing-public-participation-urban-design-through-digital-tools-and-community"
     },
     {
+      "date": "2024-11",
+      "role": "Invited speaker",
+      "title": "Behaviours and mobility choices, a design perspective from a gaming app",
+      "event": "MISSION (Multi-modal Inclusive Smart urban mobility SolutIONs), first stakeholder meeting, Politecnico di Milano",
+      "place": "Milan"
+    },
+    {
+      "date": "2024-11",
+      "role": "Invited speaker, online",
+      "title": "Exploring AI's Potential in Higher Education Teaching",
+      "event": "Inno4Tourism, Innovative Curricula for lifelong learning of the sustainable tourism workforce"
+    },
+    {
+      "date": "2024-10",
+      "role": "TEDx talk",
+      "title": "Giardinaggio e cattedrali",
+      "lang": "it",
+      "event": "TEDx University of Palermo, Palazzo Steri",
+      "place": "Palermo",
+      "url": "/talks/"
+    },
+    {
+      "date": "2024-10",
+      "role": "Speaker, round table on new technologies and AI in teaching",
+      "title": "La didattica innovativa nelle università: pratiche e prospettive",
+      "lang": "it",
+      "event": "Conference of the CRUI and the University of Palermo",
+      "place": "Palermo"
+    },
+    {
+      "date": "2024-02",
+      "role": "Panel chair, and two papers",
+      "title": "Applications and Future Trends: Eye Tracking and AI",
+      "event": "7th International Conference on Intelligent Human Systems Integration (IHSI 2024)",
+      "place": "Palermo"
+    },
+    {
+      "date": "2023-11",
+      "role": "Chair of the round table on the environment",
+      "title": "Palermo Capitale della Nuova Normalità",
+      "lang": "it",
+      "event": "Conference",
+      "place": "Palermo"
+    },
+    {
+      "date": "2023-07",
+      "role": "Invited speaker",
+      "title": "Valledolmo Paradise",
+      "event": "CAMPUS_Asia SUAE_Asia programme, with universities in South Korea, China, Japan, the United States, Austria and Italy",
+      "place": "Valledolmo"
+    },
+    {
       "date": "2023-06",
       "role": "Organiser",
       "title": "CSX Urban Thinkers Campus 2023: Communities' Sustainable eXperiences",
@@ -114,12 +259,54 @@
       "url": "https://unhabitat.org/urbanthinkers"
     },
     {
+      "date": "2023-06",
+      "role": "Organiser",
+      "title": "Pluriversi del giovane design siciliano",
+      "lang": "it",
+      "event": "Conference under the patronage of ADI, the Italian Industrial Design Association",
+      "place": "Palermo"
+    },
+    {
+      "date": "2022-08",
+      "role": "Session co-chair",
+      "title": "Intelligence, Technology and Analytics I",
+      "event": "International Conference on Human Interaction and Emerging Technologies (IHIET 2022)"
+    },
+    {
+      "date": "2022-04",
+      "role": "Invited speaker",
+      "title": "Design Museum Week 2022",
+      "event": "Design Museum Everywhere, with Paolo Ciuccarelli, Tucker Marion and Stefano Maffei"
+    },
+    {
+      "date": "2022-04",
+      "role": "Invited speaker, with Gianni Sinni and Anna Meroni",
+      "title": "PA e Università: progettare servizi pubblici, insieme",
+      "lang": "it",
+      "event": "Department for Digital Transformation of the Italian Government"
+    },
+    {
+      "date": "2022-03",
+      "role": "Organiser",
+      "title": "World Information Architecture Day 2022: A Connected World",
+      "event": "With WIAD, the ARCA incubator and PUSH",
+      "place": "Palermo"
+    },
+    {
       "date": "2021-09",
       "role": "Organiser",
       "title": "Favara Urban Thinkers Campus 2021: Countless Futures",
       "event": "Urban Thinkers Campus with UN-Habitat and Farm Cultural Park, at the second Countless Cities biennale",
       "place": "Favara and the Sicani mountains",
       "url": "https://unhabitat.org/urbanthinkers"
+    },
+    {
+      "date": "2021-07",
+      "role": "Invited speaker",
+      "title": "Made in Italy tra sostenibilità, big data e azione",
+      "lang": "it",
+      "event": "Italian Design Day, Italian Cultural Institute",
+      "place": "Brussels"
     },
     {
       "date": "2019-11",
@@ -147,6 +334,13 @@
       "url": "https://unhabitat.org/urbanthinkers"
     },
     {
+      "date": "2019-05",
+      "role": "Invited speaker",
+      "title": "Fostering inclusion and participation of migrants: the rope of sharing mobility",
+      "event": "Conference, with the research of MUV in six European cities",
+      "place": "Palermo"
+    },
+    {
       "date": "2018-02",
       "role": "Training organiser, with PUSH",
       "title": "Design Sprint for Urban Innovation",
@@ -171,12 +365,29 @@
       "url": "https://unhabitat.org/urbanthinkers"
     },
     {
+      "date": "2016-11",
+      "role": "Invited speaker",
+      "title": "Il caso studio di TrafficO2 e l'UX di MUV per la mobilità sostenibile",
+      "lang": "it",
+      "event": "World Usability Day: Sustainable UX for an inclusive world",
+      "place": "Rome"
+    },
+    {
       "date": "2016-10",
       "role": "Workshop organiser",
       "title": "Service Design for Urban Innovation",
       "event": "Habitat III, the United Nations Conference on Housing and Sustainable Urban Development, Habitat III Village",
       "place": "Quito",
       "url": "https://habitat3.org/the-conference/village/51-service-design-for-urban-innovation"
+    },
+    {
+      "date": "2015-12",
+      "role": "TEDx talk",
+      "title": "Il futuro è dappertutto",
+      "lang": "it",
+      "event": "TEDx Scuola Superiore di Catania",
+      "place": "Catania",
+      "url": "/talks/"
     },
     {
       "date": "2015-09",
@@ -187,12 +398,70 @@
       "url": "https://unhabitat.org/urbanthinkers"
     },
     {
+      "date": "2015-05",
+      "role": "Invited speaker",
+      "title": "How to track behaviours' changes toward more sustainable mobility habits: the serious game of trafficO2",
+      "event": "Design, Social Media and Technology to Foster Civic Self-Organisation",
+      "place": "Hasselt"
+    },
+    {
+      "date": "2015-02",
+      "role": "Organiser",
+      "title": "World Information Architecture Day 2015",
+      "event": "With the Information Architecture Institute, Palazzo Pretorio",
+      "place": "Palermo"
+    },
+    {
       "date": "2014-12",
       "role": "Invited speaker",
       "title": "Mobility and Behaviours: trafficO2",
       "event": "Behavior, Energy and Climate Change Conference (BECC)",
       "place": "Washington DC",
       "programme": "/assets/img/evidence/2014-becc-washington.avif"
+    },
+    {
+      "date": "2014-11",
+      "role": "Organiser",
+      "title": "Global Sustainability Jam",
+      "event": "International design jam, Moltivolti",
+      "place": "Palermo"
+    },
+    {
+      "date": "2014-10",
+      "role": "Organiser of the City as a Service session",
+      "title": "Urban Thinkers Campus: The City We Need",
+      "event": "UN-Habitat",
+      "place": "Caserta"
+    },
+    {
+      "date": "2014-06",
+      "role": "Invited speaker, panel New Ideas",
+      "title": "Il progetto urbano leggero",
+      "lang": "it",
+      "event": "Architects meet in Selinunte_OFF",
+      "place": "Selinunte"
+    },
+    {
+      "date": "2014-03",
+      "role": "Invited speaker, panel on mobility systems for citizens",
+      "title": "trafficO2",
+      "event": "Mobilità e logistica urbana: tendenze, prodotti, servizi e progetti, Politecnico di Torino",
+      "place": "Turin"
+    },
+    {
+      "date": "2013-10",
+      "role": "Invited speaker, panel on gamification in the city",
+      "title": "trafficO2",
+      "event": "Smart City Exhibition",
+      "place": "Bologna"
+    },
+    {
+      "date": "2013-09",
+      "role": "Invited speaker",
+      "title": "Social network per la mobilità sostenibile",
+      "lang": "it",
+      "event": "LIGHT 2013, European Researchers' Night, IRPPS-CNR",
+      "place": "Naples"
     }
   ]
 }
