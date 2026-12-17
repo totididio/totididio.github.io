@@ -1,5 +1,5 @@
 {
-  "about": "Public talks, conferences, panels and seminars: from January 2026 taken from the CV vault (letters A and T); earlier years are the conference entries of the vault (letter A), plus two guest lectures of 2025 found in the university missions portal. The News page shows the current year; earlier years have their own /news/YYYY/ page, and a new year moves over on its own at the first build of January. 'date' is YYYY-MM-DD, YYYY-MM or YYYY, as precise as the source.",
+  "about": "Public talks, conferences, panels and seminars: from January 2026 taken from the CV vault (letters A and T); earlier years are the conference entries of the vault (letter A), plus two guest lectures of 2025 (J01, J02) and the talks listed in the PUSH report 2013-2020, dated by year only. The News page shows the current year; earlier years have their own /news/YYYY/ page, and a new year moves over on its own at the first build of January. 'date' is YYYY-MM-DD, YYYY-MM or YYYY, as precise as the source.",
   "items": [
     {
       "date": "2026-12-10",
@@ -83,7 +83,7 @@
     },
     {
       "date": "2025-11",
-      "role": "Guest lecture, then two days as tutor in the Impact Studio",
+      "role": "Guest lecture, and tutor in the Impact Studio",
       "title": "Reinventing business to contribute to the development agenda: a practical view",
       "event": "Course at Sciences Po",
       "place": "Paris"
@@ -132,6 +132,14 @@
       "title": "Digital Design Destiny",
       "event": "Digital Design Days",
       "place": "Palermo"
+    },
+    {
+      "date": "2025-06",
+      "role": "Paper, with Paola La Scala",
+      "title": "Advancing design education: integrating service design, peer mentoring and generative AI in project-based learning",
+      "event": "EDULEARN25, International Conference on Education and New Learning Technologies, Architecture and Interior Design Education session",
+      "place": "Palma",
+      "url": "https://doi.org/10.21125/edulearn.2025.0988"
     },
     {
       "date": "2025-05",
@@ -183,12 +191,6 @@
       "lang": "it",
       "event": "Conference of the University of Palermo's prison campus, Palazzo Steri",
       "place": "Palermo"
-    },
-    {
-      "date": "2025",
-      "role": "Paper",
-      "title": "Advancing design education: integrating service design, peer mentoring and generative AI in project-based learning",
-      "event": "EDULEARN25, International Conference on Education and New Learning Technologies, Architecture and Interior Design Education session"
     },
     {
       "date": "2024-11",
@@ -341,6 +343,46 @@
       "place": "Palermo"
     },
     {
+      "date": "2019",
+      "role": "Presentation of MUV",
+      "title": "Digital Transport Days 2019",
+      "place": "Helsinki"
+    },
+    {
+      "date": "2019",
+      "role": "Presentation of MUV",
+      "title": "CIVITAS Forum 2019: Going Back to the Future",
+      "place": "Graz"
+    },
+    {
+      "date": "2019",
+      "role": "Speaker",
+      "title": "The MUV University League: who's gonna win the first EU sustainable mobility championship?",
+      "event": "U-Mob Life II Conference, University of Technology",
+      "place": "Krakow"
+    },
+    {
+      "date": "2019",
+      "role": "Presentation of MUV",
+      "title": "European Mobility Week 2019",
+      "event": "Cre.Zi Plus",
+      "place": "Palermo"
+    },
+    {
+      "date": "2019",
+      "role": "Presentation of MUV",
+      "title": "EU-Give Demo Day",
+      "event": "Cre.Zi Plus",
+      "place": "Palermo"
+    },
+    {
+      "date": "2018-12",
+      "role": "Paper, with Lissandrello, Schillaci, Caroleo, Vesco and D'Hespeel",
+      "title": "MUV: a game to encourage sustainable mobility habits",
+      "event": "GALA 2018, Games and Learning Alliance Conference, Museo Riso",
+      "place": "Palermo"
+    },
+    {
       "date": "2018-02",
       "role": "Training organiser, with PUSH",
       "title": "Design Sprint for Urban Innovation",
@@ -365,6 +407,27 @@
       "url": "https://unhabitat.org/urbanthinkers"
     },
     {
+      "date": "2017",
+      "role": "Speaker",
+      "title": "The neighbourhood promise: wishful thinking or breakthrough approach?",
+      "event": "CIVITAS Forum 2017",
+      "place": "Torres Vedras"
+    },
+    {
+      "date": "2017",
+      "role": "Presentation of MUV, with Domenico Schillaci",
+      "title": "Mobility, Innovation, Participation",
+      "event": "URBACT, San Mattia dei Crociferi",
+      "place": "Palermo"
+    },
+    {
+      "date": "2017",
+      "role": "Presentation of MUV",
+      "title": "No Smog Mobility",
+      "event": "University of Palermo",
+      "place": "Palermo"
+    },
+    {
       "date": "2016-11",
       "role": "Invited speaker",
       "title": "Il caso studio di TrafficO2 e l'UX di MUV per la mobilità sostenibile",
@@ -379,6 +442,27 @@
       "event": "Habitat III, the United Nations Conference on Housing and Sustainable Urban Development, Habitat III Village",
       "place": "Quito",
       "url": "https://habitat3.org/the-conference/village/51-service-design-for-urban-innovation"
+    },
+    {
+      "date": "2016-09",
+      "role": "Speaker, with Mauro Filippi and Domenico Schillaci",
+      "title": "Social innovation in marginal contexts",
+      "event": "DPU SummerLab: Emergent Migrant Topographies, The Bartlett, University College London",
+      "place": "Palermo"
+    },
+    {
+      "date": "2016",
+      "role": "Speaker",
+      "title": "MUV: Commute to the next level",
+      "event": "Google 30 Weeks, Hyper Island",
+      "place": "New York"
+    },
+    {
+      "date": "2016",
+      "role": "Speaker, with Domenico Schillaci",
+      "title": "Designing creative and sustainable solutions in the southern part of the world",
+      "event": "TR35 Giovani Innovatori 2016, Commonground",
+      "place": "Syracuse, Sicily"
     },
     {
       "date": "2015-12",
@@ -398,6 +482,14 @@
       "url": "https://unhabitat.org/urbanthinkers"
     },
     {
+      "date": "2015-07",
+      "role": "Speaker, with Domenico Schillaci",
+      "title": "Coophousing: il Social Housing di Federabitazione",
+      "lang": "it",
+      "event": "Conference on cooperatives and changing cities, Cascina Triulza, EXPO 2015",
+      "place": "Milan"
+    },
+    {
       "date": "2015-05",
       "role": "Invited speaker",
       "title": "How to track behaviours' changes toward more sustainable mobility habits: the serious game of trafficO2",
@@ -410,6 +502,27 @@
       "title": "World Information Architecture Day 2015",
       "event": "With the Information Architecture Institute, Palazzo Pretorio",
       "place": "Palermo"
+    },
+    {
+      "date": "2015",
+      "role": "Speaker",
+      "title": "Impact through Design",
+      "event": "Conscious City Gela, TU Berlin",
+      "place": "Gela"
+    },
+    {
+      "date": "2015",
+      "role": "Speaker, with Domenico Schillaci",
+      "title": "Social/citizens networking for growing urban smartness",
+      "event": "Smart Cities in southern Europe, Spanish-Hellenic Chamber of Commerce",
+      "place": "Athens"
+    },
+    {
+      "date": "2015",
+      "role": "Speaker, with Domenico Schillaci",
+      "title": "PUSH: how to save the world in just 4 moves",
+      "event": "EGS Bootcamp 2015, Mind the Bridge Foundation",
+      "place": "Verona"
     },
     {
       "date": "2014-12",
@@ -449,6 +562,34 @@
       "place": "Turin"
     },
     {
+      "date": "2014",
+      "role": "Speaker",
+      "title": "trafficO2: move, play, win!",
+      "event": "Smart Mobility World",
+      "place": "Turin"
+    },
+    {
+      "date": "2014",
+      "role": "Speaker",
+      "title": "Innovation and mobility",
+      "event": "Social Media Week",
+      "place": "Rome"
+    },
+    {
+      "date": "2014",
+      "role": "Speaker",
+      "title": "The Lean Urban Design",
+      "event": "Blank-Disrupt",
+      "place": "Catania"
+    },
+    {
+      "date": "2014",
+      "role": "Speaker",
+      "title": "The Lean Urban Design",
+      "event": "Greentech",
+      "place": "Pisa"
+    },
+    {
       "date": "2013-10",
       "role": "Invited speaker, panel on gamification in the city",
       "title": "trafficO2",
@@ -462,6 +603,27 @@
       "lang": "it",
       "event": "LIGHT 2013, European Researchers' Night, IRPPS-CNR",
       "place": "Naples"
+    },
+    {
+      "date": "2013",
+      "role": "Speaker",
+      "title": "Smart mobility & Social Innovation",
+      "event": "National congress of AICA, the Italian association for computing",
+      "place": "Salerno"
+    },
+    {
+      "date": "2013",
+      "role": "Speaker",
+      "title": "The Lean Urban Design",
+      "event": "City of mAPPS, Open House Roma",
+      "place": "Rome"
+    },
+    {
+      "date": "2012",
+      "role": "Speaker",
+      "title": "The Thessaloniki's Umbrella",
+      "event": "Urban Code, Senseable City Lab, Massachusetts Institute of Technology (MIT)",
+      "place": "Cambridge, Massachusetts"
     }
   ]
 }
