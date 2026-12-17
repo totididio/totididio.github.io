@@ -1,0 +1,17 @@
+{#- Funded projects by theme (rows) and year (columns), from _data/trajectory.json.
+    It is a list of lists: each project carries its own year, shown on narrow screens and
+    read aloud everywhere. From 72rem the same list becomes a grid and the axis shows the years. -#}
+<div class="traj">
+  <div class="axis" aria-hidden="true">{% for c in trajectory.columns %}<span>{{ c }}</span>{% endfor %}</div>
+  <ul class="themes-by-year">
+  {%- for t in trajectory.themes %}
+    <li><span class="theme" id="tj-{{ loop.index }}">{{ t.name }}</span>
+      <ul class="marks" aria-labelledby="tj-{{ loop.index }}">
+      {%- for p in t.projects %}
+        <li style="--c: {{ trajectory.columns.indexOf(trajectory.years[p]) + 1 }}"><span class="name">{{ p }}</span> <span class="y">{{ trajectory.years[p] }}</span></li>
+      {%- endfor %}
+      </ul>
+    </li>
+  {%- endfor %}
+  </ul>
+</div>

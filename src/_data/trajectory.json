@@ -1,0 +1,19 @@
+{
+  "columns": ["2012", "2013–15", "2016", "2017–19", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+  "years": {
+    "trafficO2": "2012", "MUV": "2016", "ANGLE": "2020", "DARE": "2021", "MaLL": "2021",
+    "CSX": "2022", "OSMOSI": "2022", "MCMD": "2024", "B-CIRCULAR": "2024", "TAAFI": "2026"
+  },
+  "themes": [
+    {"name": "Behaviour change & gamification", "projects": ["trafficO2", "MUV", "ANGLE", "MCMD"]},
+    {"name": "Climate, energy & ecosystems", "projects": ["CSX"]},
+    {"name": "AI & digital tools", "projects": ["DARE", "OSMOSI", "MCMD", "TAAFI"]},
+    {"name": "Urban regeneration", "projects": ["MUV", "CSX", "OSMOSI", "MCMD"]},
+    {"name": "Participation & democracy", "projects": ["MUV", "MaLL", "OSMOSI"]},
+    {"name": "Culture & heritage", "projects": ["OSMOSI", "MCMD"]},
+    {"name": "Rural areas & small towns", "projects": ["MaLL"]},
+    {"name": "Education", "projects": ["MUV", "ANGLE", "DARE", "B-CIRCULAR", "TAAFI"]},
+    {"name": "Circular economy", "projects": ["B-CIRCULAR"]},
+    {"name": "Mobility", "projects": ["trafficO2", "MUV"]}
+  ]
+}

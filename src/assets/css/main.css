@@ -553,10 +553,39 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .tl-full ul > li::before { left: calc(-1 * var(--s6) - var(--dot) / 2 - 0.5px); top: 0.45em; }
 .tl-full > li:target .yr { color: var(--accent); }
 
+/* ---------- 12. trajectory: funded projects by theme and year, on Projects ---------- */
+
+/* Narrow: a list per theme, each project with its year. From 72rem: a grid, the dot sits on
+   the line of its year. Column widths leave room for the labels, so they are not to scale. */
+.traj { --dot: 0.75rem; position: relative; font-family: var(--font-sans); font-size: var(--fs-s); line-height: 1.35; }
+.traj ul { list-style: none; margin: 0; padding: 0; }
+.traj .axis { display: none; }
+.themes-by-year { border-bottom: 1px solid var(--line); }
+.themes-by-year > li { display: grid; gap: var(--s2) var(--s6); padding-block: var(--s3); border-top: 1px solid var(--line); }
+.traj .theme { font-weight: 600; }
+.traj .marks { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s6); }
+.traj .marks > li { position: relative; padding-left: calc(var(--dot) + var(--s2)); white-space: nowrap; }
+.traj .marks > li::before { content: ""; position: absolute; left: 0; top: 0.2em; width: var(--dot); height: var(--dot); border-radius: 50%; background: var(--sky); }
+.traj .y { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+@media (min-width: 36rem) { .themes-by-year > li { grid-template-columns: 11rem minmax(0, 1fr); } }
+@media (min-width: 72rem) {
+  .traj { padding-top: var(--s8); }
+  .themes-by-year > li { column-gap: var(--s4); }
+  .traj .axis { position: absolute; inset: 0 0 0 calc(11rem + var(--s4)); color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .traj .axis, .traj .marks { display: grid; grid-template-columns: 0.8fr 1.15fr 0.8fr 1.15fr 1.15fr 1.05fr 1.1fr 0.85fr 1fr 0.85fr 0.9fr; gap: var(--s2) 0; }
+  .traj .axis span { border-left: 1px solid var(--line); padding-left: 0.625rem; white-space: nowrap; min-width: 0; }
+  .themes-by-year { position: relative; }
+  .traj .marks { grid-auto-flow: row dense; }
+  .traj .marks > li { grid-column: var(--c); min-width: 0; padding-left: 0.625rem; }
+  .traj .marks > li::before { left: calc(var(--dot) / -2 + 0.5px); }
+  .traj .name { position: relative; background: var(--paper); }
+  .traj .y { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
 /* Windows high contrast: the system repaints backgrounds, so the line and the filled dots
    would vanish. Draw them in the system text colour; hollow shapes stay hollow. */
 @media (forced-colors: active) {
-  .tl::before, .tl li::before, .tl-full ul > li::before, .tl-key li::before {
+  .tl::before, .tl li::before, .tl-full ul > li::before, .tl-key li::before, .traj .marks > li::before {
     forced-color-adjust: none; background: CanvasText; border-color: CanvasText;
   }
   .t-organisation::before, .t-award::before { background: Canvas !important; }
