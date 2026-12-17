@@ -9,7 +9,7 @@
     "trafficO2": {"year": "2012", "role": "coordinator"},
     "MUV": {"year": "2017", "role": "coordinator"},
     "ANGLE": {"year": "2020", "role": "pi"},
-    "DARE": {"year": "2021", "role": "pi"},
+    "DARE": {"year": "2021", "role": "member"},
     "MaLL": {"year": "2021", "role": "pi"},
     "CSX": {"year": "2022", "role": "coordinator"},
     "OSMOSI": {"year": "2023", "role": "pi"},
