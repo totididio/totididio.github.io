@@ -27,7 +27,7 @@
     {"name": "Urban regeneration", "projects": ["MUV", "CSX", "OSMOSI", "MCMD"]},
     {"name": "Participation & democracy", "projects": ["MUV", "MaLL", "OSMOSI", "NEXTLOGIC"]},
     {"name": "Culture & heritage", "projects": ["OSMOSI", "MCMD"]},
-    {"name": "Rural areas & small towns", "projects": ["MaLL"]},
+    {"name": "Rural areas & small towns", "projects": ["MaLL", "CSX"]},
     {"name": "Education", "projects": ["MUV", "ANGLE", "DARE", "CLI-MET", "B-CIRCULAR", "TAAFI"]},
     {"name": "Circular economy", "projects": ["B-CIRCULAR"]},
     {"name": "Mobility", "projects": ["trafficO2", "MUV", "MOST", "NEXTLOGIC"]}
