@@ -1,19 +1,35 @@
 {
-  "columns": ["2012", "2013–15", "2016", "2017–19", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
-  "years": {
-    "trafficO2": "2012", "MUV": "2016", "ANGLE": "2020", "DARE": "2021", "MaLL": "2021",
-    "CSX": "2022", "OSMOSI": "2022", "MCMD": "2024", "B-CIRCULAR": "2024", "TAAFI": "2026"
+  "columns": ["2012", "2013–16", "2017", "2018–19", "2020", "2021", "2022", "2023", "2024", "2025", "2026", "2027"],
+  "roles": {
+    "coordinator": "Project coordinator",
+    "pi": "Principal investigator for the partner",
+    "member": "Research team member"
+  },
+  "projects": {
+    "trafficO2": {"year": "2012", "role": "coordinator"},
+    "MUV": {"year": "2017", "role": "coordinator"},
+    "ANGLE": {"year": "2020", "role": "pi"},
+    "DARE": {"year": "2021", "role": "pi"},
+    "MaLL": {"year": "2021", "role": "pi"},
+    "CSX": {"year": "2022", "role": "coordinator"},
+    "OSMOSI": {"year": "2023", "role": "pi"},
+    "MCMD": {"year": "2024", "role": "pi"},
+    "MOST": {"year": "2025", "role": "member"},
+    "CLI-MET": {"year": "2025", "role": "member"},
+    "NEXTLOGIC": {"year": "2026", "role": "pi"},
+    "B-CIRCULAR": {"year": "2026", "role": "pi"},
+    "TAAFI": {"year": "2027", "role": "member"}
   },
   "themes": [
-    {"name": "Behaviour change & gamification", "projects": ["trafficO2", "MUV", "ANGLE", "MCMD"]},
-    {"name": "Climate, energy & ecosystems", "projects": ["CSX"]},
+    {"name": "Behaviour change & gamification", "projects": ["trafficO2", "MUV", "ANGLE", "MCMD", "MOST"]},
+    {"name": "Climate, energy & ecosystems", "projects": ["CSX", "CLI-MET", "NEXTLOGIC"]},
     {"name": "AI & digital tools", "projects": ["DARE", "OSMOSI", "MCMD", "TAAFI"]},
     {"name": "Urban regeneration", "projects": ["MUV", "CSX", "OSMOSI", "MCMD"]},
-    {"name": "Participation & democracy", "projects": ["MUV", "MaLL", "OSMOSI"]},
+    {"name": "Participation & democracy", "projects": ["MUV", "MaLL", "OSMOSI", "NEXTLOGIC"]},
     {"name": "Culture & heritage", "projects": ["OSMOSI", "MCMD"]},
     {"name": "Rural areas & small towns", "projects": ["MaLL"]},
-    {"name": "Education", "projects": ["MUV", "ANGLE", "DARE", "B-CIRCULAR", "TAAFI"]},
+    {"name": "Education", "projects": ["MUV", "ANGLE", "DARE", "CLI-MET", "B-CIRCULAR", "TAAFI"]},
     {"name": "Circular economy", "projects": ["B-CIRCULAR"]},
-    {"name": "Mobility", "projects": ["trafficO2", "MUV"]}
+    {"name": "Mobility", "projects": ["trafficO2", "MUV", "MOST", "NEXTLOGIC"]}
   ]
 }

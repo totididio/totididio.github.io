@@ -565,14 +565,20 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .traj .theme { font-weight: 600; }
 .traj .marks { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s6); }
 .traj .marks > li { position: relative; padding-left: calc(var(--dot) + var(--s2)); white-space: nowrap; }
-.traj .marks > li::before { content: ""; position: absolute; left: 0; top: 0.2em; width: var(--dot); height: var(--dot); border-radius: 50%; background: var(--sky); }
+.traj .marks > li::before { content: ""; position: absolute; left: 0; top: 0.2em; width: var(--dot); height: var(--dot); background: var(--sky); }
+/* The role is in the shape: square, disc, ring. */
+:is(.roles, .traj .marks) > .r-pi::before, :is(.roles, .traj .marks) > .r-member::before { border-radius: 50%; }
+:is(.roles, .traj .marks) > .r-member::before { box-sizing: border-box; border: 2px solid var(--sky); background: var(--paper); }
+.tl-key.roles { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s6); margin-bottom: var(--s4); }
 .traj .y { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 @media (min-width: 36rem) { .themes-by-year > li { grid-template-columns: 11rem minmax(0, 1fr); } }
 @media (min-width: 72rem) {
-  .traj { padding-top: var(--s8); }
-  .themes-by-year > li { column-gap: var(--s4); }
-  .traj .axis { position: absolute; inset: 0 0 0 calc(11rem + var(--s4)); color: var(--ink-soft); font-variant-numeric: tabular-nums; }
-  .traj .axis, .traj .marks { display: grid; grid-template-columns: 0.8fr 1.15fr 0.8fr 1.15fr 1.15fr 1.05fr 1.1fr 0.85fr 1fr 0.85fr 0.9fr; gap: var(--s2) 0; }
+  /* The chart takes the whole section: it starts under the label, three columns to the left. */
+  .wide > .label { position: static; }
+  .traj { padding-top: var(--s8); margin-left: calc((100% + var(--gap)) / -3); }
+  .themes-by-year > li { grid-template-columns: 15.5rem minmax(0, 1fr); column-gap: var(--s4); }
+  .traj .axis { position: absolute; inset: 0 0 0 calc(15.5rem + var(--s4)); color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .traj .axis, .traj .marks { display: grid; grid-template-columns: 78fr 68fr 48fr 68fr 64fr 56fr 48fr 74fr 64fr 72fr 100fr 58fr; gap: var(--s2) 0; }
   .traj .axis span { border-left: 1px solid var(--line); padding-left: 0.625rem; white-space: nowrap; min-width: 0; }
   .themes-by-year { position: relative; }
   .traj .marks { grid-auto-flow: row dense; }
@@ -588,7 +594,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
   .tl::before, .tl li::before, .tl-full ul > li::before, .tl-key li::before, .traj .marks > li::before {
     forced-color-adjust: none; background: CanvasText; border-color: CanvasText;
   }
-  .t-organisation::before, .t-award::before { background: Canvas !important; }
+  .t-organisation::before, .t-award::before, .r-member::before { background: Canvas !important; }
   :is(.tl, .tl-full, .tl-key) li.t-personal::before { background: Canvas !important; color: CanvasText; }
   .tl-full > li::after { border-left-color: CanvasText; }
   :focus-visible { outline-color: Highlight; }

@@ -1,14 +1,20 @@
-{#- Funded projects by theme (rows) and year (columns), from _data/trajectory.json.
-    It is a list of lists: each project carries its own year, shown on narrow screens and
-    read aloud everywhere. From 72rem the same list becomes a grid and the axis shows the years. -#}
+{#- Funded projects by theme (rows) and start year (columns), from _data/trajectory.json.
+    It is a list of lists: each project carries its own year and role. The year shows on narrow
+    screens and the role is in the key; both are read aloud everywhere. The mark's shape, not its
+    colour, gives the role. From 72rem the list becomes a grid and the axis shows the years. -#}
+<ul class="tl-key roles" aria-label="Key: my role">
+  {%- for key, name in trajectory.roles %}
+  <li class="r-{{ key }}">{{ name }}</li>
+  {%- endfor %}
+</ul>
 <div class="traj">
   <div class="axis" aria-hidden="true">{% for c in trajectory.columns %}<span>{{ c }}</span>{% endfor %}</div>
   <ul class="themes-by-year">
   {%- for t in trajectory.themes %}
     <li><span class="theme" id="tj-{{ loop.index }}">{{ t.name }}</span>
       <ul class="marks" aria-labelledby="tj-{{ loop.index }}">
-      {%- for p in t.projects %}
-        <li style="--c: {{ trajectory.columns.indexOf(trajectory.years[p]) + 1 }}"><span class="name">{{ p }}</span> <span class="y">{{ trajectory.years[p] }}</span></li>
+      {%- for p in t.projects %}{% set d = trajectory.projects[p] %}
+        <li class="r-{{ d.role }}" style="--c: {{ trajectory.columns.indexOf(d.year) + 1 }}"><span class="name">{{ p }}</span> <span class="y">{{ d.year }}</span><span class="visually-hidden">, {{ trajectory.roles[d.role] | lower }}</span></li>
       {%- endfor %}
       </ul>
     </li>
