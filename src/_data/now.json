@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-21",
   "news": [
+    {
+      "when": "Dec 2026",
+      "text": "The first episode of <a href=\"/projects/interferenze/\" lang=\"it\">Interferenze</a> is out: a podcast of CSX Lab in which Federico M. Butera and design students take apart the systems behind the news. Six episodes until April 2027"
+    },
     {
       "when": "Oct 2026",
       "text": "ADI Design Index 2026, three projects selected: <a href=\"https://www.adi-design.org/2026_r00658\">Instant Handbook</a>, <a href=\"https://www.adi-design.org/2026_o00681\">OSMOSI</a>, and the <a href=\"https://www.adi-design.org/2026_o00531\">Museum of the Diffuse Cities of the World</a>"
