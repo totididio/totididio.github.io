@@ -25,7 +25,7 @@
     {"name": "Climate, energy & ecosystems", "projects": ["CSX", "CLI-MET", "NEXTLOGIC"]},
     {"name": "AI & digital tools", "projects": ["DARE", "OSMOSI", "MCMD", "TAAFI"]},
     {"name": "Urban regeneration", "projects": ["MUV", "CSX", "OSMOSI", "MCMD"]},
-    {"name": "Participation & democracy", "projects": ["MUV", "MaLL", "OSMOSI", "NEXTLOGIC"]},
+    {"name": "Participation & social innovation", "projects": ["MUV", "MaLL", "DARE", "CSX", "OSMOSI", "NEXTLOGIC", "B-CIRCULAR"]},
     {"name": "Culture & heritage", "projects": ["OSMOSI", "MCMD"]},
     {"name": "Rural areas & small towns", "projects": ["MaLL", "CSX"]},
     {"name": "Education", "projects": ["MUV", "ANGLE", "DARE", "CLI-MET", "B-CIRCULAR", "TAAFI"]},
