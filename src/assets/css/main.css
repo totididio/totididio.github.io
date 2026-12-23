@@ -311,6 +311,13 @@ main > section > * + * { margin-top: var(--s6); }
 .page-head p { margin: 0; }
 .lede { font-size: var(--fs-m); line-height: 1.5; color: var(--ink-soft); }
 .page-head .lede { max-width: 46ch; }
+/* A square cover beside the introduction; on narrow screens it sits between the two ledes. */
+.cover img { width: 100%; max-width: 22rem; }
+@media (min-width: 56rem) {
+  .with-cover { grid-template-columns: minmax(0, 1fr) 22rem; grid-template-rows: auto auto 1fr; column-gap: var(--gap); }
+  .with-cover > * { grid-column: 1; }
+  .with-cover > .cover { grid-area: 1 / 2 / span 3; }
+}
 .page-head .contact { font-size: var(--fs-m); font-weight: 600; overflow-wrap: anywhere; }
 .page .sec { padding-block: var(--s12); }
 @media (min-width: 56rem) { .page .sec { padding-block: var(--s16); } }
